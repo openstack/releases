@@ -1,15 +1,10 @@
 ---
 $schema: "http://json-schema.org/schema#"
 $id: "https://opendev.org/openstack/releases/src/branch/master/README.rst"
-
 # Do not allow any properties not defined here. This lets us catch
 # typos.
 additionalProperties: false
-
-required:
-  - team
-  - type
-
+required: ["team", "type"]
 properties:
   team:
     type: "string"
@@ -30,10 +25,24 @@ properties:
     type: "boolean"
   release-model:
     type: "string"
-    enum: ["cycle-with-intermediary", "cycle-with-milestones", "cycle-trailing", "untagged", "cycle-with-rc", "cycle-automatic", "abandoned"]
+    enum:
+      - "cycle-with-intermediary"
+      - "cycle-with-milestones"
+      - "cycle-trailing"
+      - "untagged"
+      - "cycle-with-rc"
+      - "cycle-automatic"
+      - "abandoned"
   type:
     type: "string"
-    enum: ["horizon-plugin", "library", "client-library", "service", "tempest-plugin", "other", "trailing"]
+    enum:
+      - "horizon-plugin"
+      - "library"
+      - "client-library"
+      - "service"
+      - "tempest-plugin"
+      - "other"
+      - "trailing"
   artifact-link-mode:
     type: "string"
     enum: ["tarball", "none"]
@@ -47,17 +56,32 @@ properties:
         type: "array"
         items:
           type: "string"
-          enum: [ "no-artifact-build-job", "retired" ]
+          enum: ["no-artifact-build-job", "retired"]
       tarball-base:
         type: "string"
   release-type:
     type: "string"
-    enum: [ "python-service", "python-pypi", "xstatic", "fuel",
-            "nodejs", "puppet", "neutron", "horizon", "openstack-manuals",
-            "manila-image-elements", "openstack-virtual-baremetal", "generic" ]
+    enum:
+      - "python-service"
+      - "python-pypi"
+      - "xstatic"
+      - "fuel"
+      - "nodejs"
+      - "puppet"
+      - "neutron"
+      - "horizon"
+      - "openstack-manuals"
+      - "manila-image-elements"
+      - "openstack-virtual-baremetal"
+      - "generic"
   stable-branch-type:
     type: "string"
-    enum: [ "std", "tagless", "upstream", "none", "std-with-versions" ]
+    enum:
+      - "std"
+      - "tagless"
+      - "upstream"
+      - "none"
+      - "std-with-versions"
   cycle-highlights:
     type: "array"
     items:
@@ -92,7 +116,7 @@ properties:
           type: "array"
           items:
             type: "string"
-            enum: [ "forced", "skipped-sig" ]
+            enum: ["forced", "skipped-sig"]
       required: ["version", "projects"]
       additionalProperties: False
   branches:
@@ -111,9 +135,9 @@ properties:
   stable-status:
     type: "string"
     enum:
-      - future
-      - development
-      - maintained
-      - extended maintenance
-      - unmaintained
-      - end of life
+      - "future"
+      - "development"
+      - "maintained"
+      - "extended maintenance"
+      - "unmaintained"
+      - "end of life"

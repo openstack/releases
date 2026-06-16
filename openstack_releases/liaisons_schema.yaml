@@ -1,10 +1,8 @@
 ---
 $schema: "http://json-schema.org/schema#"
 $id: "https://opendev.org/openstack/releases/src/branch/master/README.rst"
-
 # Do not allow any properties not defined here. This lets us catch
 # typos.
-
 type: "object"
 additional_properties:
   type: "array"
@@ -15,9 +13,9 @@ additional_properties:
       - irc
       - email
     properties:
-        name:
-           type: "string"
-        irc:
-           type: "string"
-        email:
-           type: "string"
+      name:
+        type: "string"
+      irc:
+        type: "string"
+      email:
+        type: "string"
