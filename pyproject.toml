@@ -60,3 +60,6 @@ get-series-id = "openstack_releases.cmds.get_series_id:main"
 
 [tool.setuptools.packages.find]
 include = ["openstack_releases*"]
+
+[tool.setuptools.package-data]
+openstack_releases = ["data/*.yaml"]

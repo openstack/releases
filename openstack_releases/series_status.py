@@ -15,6 +15,7 @@
 """
 
 import collections.abc
+import importlib.resources
 import os.path
 
 from openstack_releases import yamlutils
@@ -88,9 +89,13 @@ class SeriesStatus(collections.abc.Mapping):
 
     @classmethod
     def default(cls):
-        module_path = os.path.dirname(__file__)
-        root_dir = os.path.dirname(module_path)
-        return cls.from_directory(os.path.join(root_dir, 'data'))
+        ref = (
+            importlib.resources.files('openstack_releases') /
+            'data' /
+            'series_status.yaml'
+        )
+        raw_data = yamlutils.loads(ref.read_text(encoding='utf-8'))
+        return cls(raw_data)
 
     @staticmethod
     def _load_series_status_data(root_dir):
