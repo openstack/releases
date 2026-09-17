@@ -24,7 +24,8 @@ items:
         - "unmaintained"
         - "end of life"
     slurp:
-      type: "string"
+      type: "boolean"
+      default: false
     initial-release:
       type: "date"
     eol-date:

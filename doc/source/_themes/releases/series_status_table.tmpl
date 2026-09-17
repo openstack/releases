@@ -17,7 +17,7 @@
      * EOL Date
 {%- for series in data %}
    - * :doc:`{{ series['name'] }}/index`
-       {%- if 'slurp' in series %}   (:ref:`SLURP <slurp>`) {%- endif %}
+       {%- if series.get('slurp') %}   (:ref:`SLURP <slurp>`) {%- endif %}
      * {{ phase_link(series['status']) }}
        {%- if series['status'] == 'extended maintenance' %} (see :ref:`note <extended-maintenance-note>` below) {%- endif %}
      * {{ series['initial-release'] }} {%- if series['status'] in ['development', 'future'] %} *estimated* :doc:`(schedule) <{{ series['name'] }}/schedule>`{%- endif %}

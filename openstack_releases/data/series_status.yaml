@@ -2,7 +2,7 @@
 - name: indri
   release-id: 2027.1
   status: development
-  slurp: yes
+  slurp: true
   initial-release: 2027-03-24
   next-phase:
     status: maintained
@@ -14,6 +14,7 @@
 - name: hibiscus
   release-id: 2026.2
   status: maintained
+  slurp: false
   initial-release: 2026-09-30
   next-phase:
     status: end of life
@@ -25,7 +26,7 @@
 - name: gazpacho
   release-id: 2026.1
   status: maintained
-  slurp: yes
+  slurp: true
   initial-release: 2026-04-01
   next-phase:
     status: unmaintained
@@ -37,6 +38,7 @@
 - name: flamingo
   release-id: 2025.2
   status: maintained
+  slurp: false
   initial-release: 2025-10-01
   next-phase:
     status: end of life
@@ -48,7 +50,7 @@
 - name: epoxy
   release-id: 2025.1
   status: unmaintained
-  slurp: yes
+  slurp: true
   initial-release: 2025-04-02
   next-phase:
     status: end of life
@@ -59,6 +61,7 @@
 - name: dalmatian
   release-id: 2024.2
   status: end of life
+  slurp: false
   initial-release: 2024-10-02
   eol-date: 2026-04-29
   signing-key:
@@ -68,7 +71,7 @@
 - name: caracal
   release-id: 2024.1
   status: unmaintained
-  slurp: yes
+  slurp: true
   initial-release: 2024-04-03
   next-phase:
     status: end of life
@@ -79,6 +82,7 @@
 - name: bobcat
   release-id: 2023.2
   status: end of life
+  slurp: false
   initial-release: 2023-10-04
   eol-date: 2025-04-30
   signing-key:
@@ -88,7 +92,7 @@
 - name: antelope
   release-id: 2023.1
   status: unmaintained
-  slurp: yes
+  slurp: true
   initial-release: 2023-03-22
   next-phase:
     status: end of life
