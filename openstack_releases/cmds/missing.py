@@ -16,7 +16,6 @@
 
 import argparse
 import glob
-import os
 import os.path
 
 # Disable warnings about insecure connections.

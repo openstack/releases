@@ -13,7 +13,6 @@
 #    under the License.
 
 import datetime
-import os
 import os.path
 import textwrap
 from unittest import mock

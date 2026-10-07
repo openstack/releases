@@ -140,9 +140,9 @@ class TextWrapper(textwrap.TextWrapper):
         """
         space_left = max(width - cur_len, 1)
         if self.break_long_words:
-            l, r = self._break_word(reversed_chunks[-1], space_left)
-            cur_line.append(l)
-            reversed_chunks[-1] = r
+            x, y = self._break_word(reversed_chunks[-1], space_left)
+            cur_line.append(x)
+            reversed_chunks[-1] = y
 
         elif not cur_line:
             cur_line.append(reversed_chunks.pop())

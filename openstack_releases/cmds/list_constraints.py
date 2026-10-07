@@ -17,7 +17,6 @@
 
 import argparse
 import glob
-import os
 import os.path
 
 from openstack_releases import yamlutils

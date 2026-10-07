@@ -17,7 +17,6 @@ import collections
 import copy
 import functools
 import glob
-import os
 import os.path
 import weakref
 

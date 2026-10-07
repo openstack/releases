@@ -15,7 +15,6 @@
 
 import glob
 import logging
-import os
 import os.path
 
 import requests
