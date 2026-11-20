@@ -6,3 +6,11 @@ team: OpenStackAnsible
 type: trailing
 repository-settings:
   openstack/openstack-ansible: {}
+releases:
+  - version: 34.0.0.0rc1
+    projects:
+      - repo: openstack/openstack-ansible
+        hash: 3f153e43fe5599638d9c5c9b32dfde6ecf6fe1d3
+branches:
+  - name: stable/2026.2
+    location: 34.0.0.0rc1
