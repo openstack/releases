@@ -6,3 +6,8 @@ team: cinder
 type: library
 repository-settings:
   openstack/os-brick: {}
+releases:
+  - version: 7.2.0
+    projects:
+      - repo: openstack/os-brick
+        hash: 0a540c0993cfff525370fbe5375500113da221d0
