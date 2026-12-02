@@ -33,6 +33,7 @@ repository-settings:
   openstack/openstack-ansible-os_cinder: {}
   openstack/openstack-ansible-os_cloudkitty: {}
   openstack/openstack-ansible-os_designate: {}
+  openstack/openstack-ansible-os_freezer: {}
   openstack/openstack-ansible-os_glance: {}
   openstack/openstack-ansible-os_gnocchi: {}
   openstack/openstack-ansible-os_heat: {}
@@ -57,3 +58,59 @@ repository-settings:
   openstack/openstack-ansible-plugins: {}
   openstack/openstack-ansible-rabbitmq_server: {}
   openstack/openstack-ansible-repo_server: {}
+branches:
+  - location:
+      openstack/ansible-role-frrouting: 61af72343ba4e78bb5c6aa9d9f67063fd3c8b0a1
+      openstack/ansible-role-httpd: 2a25dc6e34dac284e3ed2f4564aef4ae562eba53
+      openstack/ansible-role-pki: 8fffb35b3e5a6e10f74fe6ebf441b86a8f40f0be
+      openstack/ansible-role-python_venv_build: 21f2df11e34a9b857f1b65d859ae00c8550a0e7f
+      openstack/ansible-role-systemd_mount: 0b4ed636e116434f4fcf7c9468ddf46d8f43d755
+      openstack/ansible-role-systemd_networkd: 37ca5bba643a9ddacb4d7308aaae14976b9c0a73
+      openstack/ansible-role-systemd_service: 2b1effebed8b4f990222e8e3d6e4237a86ce7ebb
+      openstack/ansible-role-uwsgi: 78a066b4d3bfd6813e5919e0959ea91ca3874ba9
+      openstack/ansible-role-zookeeper: 0449203094893cc3477ce0d2b030cfda37249df6
+      openstack/ansible-hardening: f0d70b4d1c2831abc52a4163e76e64d6b3682616
+      openstack/openstack-ansible-apt_package_pinning: f9839f1fe9f8a6ba03dfa3b71a715167ab3195f7
+      openstack/openstack-ansible-ceph_client: b45efaf2268279d3971c5e8fe30dd4e687f600d5
+      openstack/openstack-ansible-galera_server: f11abdb59114395fea35a77cf5cdfcec9159fb96
+      openstack/openstack-ansible-haproxy_server: b55b762572a160a89e7f3246073c09d2df882fa2
+      openstack/openstack-ansible-lxc_container_create: 0ada6c7a01ebedc87f9bd23afa1e0b2081234a6d
+      openstack/openstack-ansible-lxc_hosts: 99748cd126fea054e2de988cdd82fdd08f0f8a50
+      openstack/openstack-ansible-memcached_server: e23aecb9edd8f0385ae8fef821d7e336e2eb60ed
+      openstack/openstack-ansible-openstack_hosts: 8466618485430d78b5ac4813dc88f1025cb46f47
+      openstack/openstack-ansible-openstack_openrc: 2404c2d2f13c7462ea81abe8fccdbec2f1782f8f
+      openstack/openstack-ansible-ops: b5244537b046651afe3895bfbe46c9c9ca4e5b89
+      openstack/openstack-ansible-os_adjutant: d82774970b5fd4e07487c476cd84ba9a909bb6fb
+      openstack/openstack-ansible-os_aodh: 539e35e954a225226cc93f552d09f94c6da0d878
+      openstack/openstack-ansible-os_barbican: adc3b6313a058f5fb9fdb2edc17676b9c3c75a4f
+      openstack/openstack-ansible-os_blazar: 6ecbbf7e9b06cb9eaac3c2c0f1e20e12a74cc9aa
+      openstack/openstack-ansible-os_ceilometer: 33e921e13dfd881d7e8fd80d09a2216251060efb
+      openstack/openstack-ansible-os_cinder: 324dd3979290aa76c605f53ad56f756f7393f728
+      openstack/openstack-ansible-os_cloudkitty: 7a2f3625372c2290a199d9e3efca280ec4b1593c
+      openstack/openstack-ansible-os_designate: cfe5bd31dbb87e9b73691b0dfc8721d3e114fe93
+      openstack/openstack-ansible-os_freezer: 922b6b0f77645c41835821593e5ea25f41b9fe4c
+      openstack/openstack-ansible-os_glance: 98a3e1d3ee99de66bda0aa28f220c067da326b03
+      openstack/openstack-ansible-os_gnocchi: 499801f3688428608b9d5bcf629a372fb881cb7a
+      openstack/openstack-ansible-os_heat: eec315c40836ba2e2cca097b5aeb013180f84cc7
+      openstack/openstack-ansible-os_horizon: 773e9e6a65721e3b03efb48c5ce610bd213eee84
+      openstack/openstack-ansible-os_ironic: 001096e76ae30055228c328bf2d26ff0621ce365
+      openstack/openstack-ansible-os_keystone: 95d1171cb8b44d47382d7383a82bc574b112840a
+      openstack/openstack-ansible-os_magnum: 07c340cef5004aae9021c0e2bac843e56a540e0f
+      openstack/openstack-ansible-os_manila: ab41c71c87da26966183d89bf216acbcb04f950c
+      openstack/openstack-ansible-os_masakari: afdc5cfdb095fd8198243ab885bd4e4b51167269
+      openstack/openstack-ansible-os_mistral: a977dfccd6338043bd8c73b643ec23f430c41406
+      openstack/openstack-ansible-os_neutron: a3315fafdc987d67749d407fb2d2441bc5c865a6
+      openstack/openstack-ansible-os_nova: 2b4624b2c5399c1e3418ac5023fd3f56457f9755
+      openstack/openstack-ansible-os_octavia: 7749cda1550eec4c01ddd3570eb06cf4297da197
+      openstack/openstack-ansible-os_placement: 825ba2cd408b64648089c214db0dcc8ee76494e5
+      openstack/openstack-ansible-os_rally: 26c441c2ea3e6fd30aba8e514be1c054e9d59c0a
+      openstack/openstack-ansible-os_skyline: 98e5e3d6384af3e09eff0a3d79ae0add6c983e8d
+      openstack/openstack-ansible-os_swift: 44d89490429e4797fcd8e82134a6ad81e2523250
+      openstack/openstack-ansible-os_tacker: e20a3910497aa1ca5ce49aae8de50fd3466b67f7
+      openstack/openstack-ansible-os_tempest: 531a4afbf82e1ef10c2f13bc9b3cd157e70460d9
+      openstack/openstack-ansible-os_trove: 8fdd17d54a082e94cdf19bf3f5459608d47e7bbf
+      openstack/openstack-ansible-os_zun: 151c3d8cc7939929547d3efef682a3ff810c5708
+      openstack/openstack-ansible-plugins: 9f37ba14397791adcd46231b6700eda9a582937f
+      openstack/openstack-ansible-rabbitmq_server: 9a37fe59f3a4f1172a95b960a4466ad21847a7af
+      openstack/openstack-ansible-repo_server: 8b0da5003f6dded8736184422dde660c55329087
+    name: stable/2026.2
