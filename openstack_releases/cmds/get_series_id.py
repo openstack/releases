@@ -11,12 +11,8 @@
 #    under the License.
 
 import argparse
-import os
 
 from openstack_releases import series_status
-
-BASE_PATH = os.path.dirname(os.path.realpath(__file__))
-ROOT_DIR = f'{BASE_PATH}/../../data'
 
 
 def main():
@@ -27,7 +23,7 @@ def main():
     )
     args = parser.parse_args()
 
-    series = series_status.SeriesStatus.from_directory(ROOT_DIR)
+    series = series_status.SeriesStatus.default()
     for release in series:
         if release == args.series:
             print(series.get(release).release_id)

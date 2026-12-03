@@ -10,25 +10,19 @@
 #    License for the specific language governing permissions and limitations
 #    under the License.
 
-import os
-
 from openstack_releases import series_sorting
 from openstack_releases import series_status
 
 
-BASE_PATH = os.path.dirname(os.path.realpath(__file__))
-ROOT_DIR = f'{BASE_PATH}/../../data'
-
-
 def eom():
-    series = series_status.SeriesStatus.from_directory(ROOT_DIR)
+    series = series_status.SeriesStatus.default()
     for current_series in sorted(series, key=series_sorting.keyfunc):
         if series.get(current_series).is_eom:
             print(current_series)
 
 
 def inbetween_eol():
-    series = series_status.SeriesStatus.from_directory(ROOT_DIR)
+    series = series_status.SeriesStatus.default()
     found_1st_unmaintained_series = False
     for current_series in sorted(series, key=series_sorting.keyfunc):
         if series.get(current_series).is_eom:
@@ -38,7 +32,7 @@ def inbetween_eol():
 
 
 def maintained():
-    series = series_status.SeriesStatus.from_directory(ROOT_DIR)
+    series = series_status.SeriesStatus.default()
     for current_series in series:
         if series.get(current_series).is_maintained:
             if current_series != 'independent':
