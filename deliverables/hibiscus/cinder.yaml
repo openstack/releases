@@ -27,6 +27,10 @@ releases:
     projects:
       - repo: openstack/cinder
         hash: 20990c7f3033c55e59ed28ca2f391f935456fe89
+  - version: 29.3.0
+    projects:
+      - repo: openstack/cinder
+        hash: 2b9ca942d92a8f1ad0eb1efd5b9b4ccaca01de17
 branches:
   - name: stable/2026.2
     location: 29.0.0.0rc1
