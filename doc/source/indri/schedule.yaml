@@ -82,16 +82,21 @@ cycle:
       - i-cinder-midcycle-2
       - i-manila-fpfreeze
       - i-manila-new-driver-deadline
+    x-project:
+      - j-election-nominations
   - start: '2027-01-25'
     end: '2027-01-29'
     name: R-8
     project-specific:
       - i-cinder-driver-features-declaration
+    x-project:
+      - j-election-nominations
   - start: '2027-02-01'
     end: '2027-02-05'
     name: R-7
     x-project:
       - i-extra-acs
+      - j-election-nominations
     project-specific:
       - i-nova-review-day
       - i-manila-mid-cycle
@@ -100,6 +105,9 @@ cycle:
     name: R-6
     x-project:
       - i-final-lib
+      - j-election-email-deadline
+      - j-election-nominations
+      - j-election-campaigning
     project-specific:
       - i-nova-review-day
   - start: '2027-02-15'
@@ -111,6 +119,8 @@ cycle:
       - i-final-clientlib
       - i-soft-sf
       - i-rf
+      - j-election-campaigning
+      - j-election-voting
     project-specific:
       - i-cinder-ci-checkpoint
   - start: '2027-02-22'
@@ -118,15 +128,20 @@ cycle:
     name: R-4
     x-project:
       - i-cycle-highlights
+      - j-election-voting
   - start: '2027-03-01'
     end: '2027-03-05'
     name: R-3
     x-project:
       - i-rc1
       - i-hard-sf
+      - j-election-voting
   - start: '2027-03-08'
     end: '2027-03-12'
     name: R-2
+    x-project:
+      - j-election-voting
+      - j-election-close
   - start: '2027-03-15'
     end: '2027-03-19'
     name: R-1
