@@ -37,6 +37,10 @@ releases:
     projects:
       - repo: openstack/openstack-ansible
         hash: d4eb954f9aa4bdefa398d2136b3d22f81f52ae4b
+  - version: 33.1.1
+    projects:
+      - repo: openstack/openstack-ansible
+        hash: 374a2e3cff3debe2b29e379cad8406f8578b5036
 branches:
   - name: stable/2026.1
     location: 33.0.0.0rc1
