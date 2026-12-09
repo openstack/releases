@@ -71,6 +71,10 @@ releases:
     projects:
       - repo: openstack/nova
         hash: 32bd8471f86fa33555dc9890b8730d83296da7b0
+  - version: 33.1.0
+    projects:
+      - repo: openstack/nova
+        hash: aa6aa6b5df337838de068b77e2495094f42b0077
 branches:
   - name: stable/2026.1
     location: 33.0.0.0rc1
