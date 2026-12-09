@@ -356,3 +356,47 @@ Manila Mid Cycle
 Manila community mid cycle checkpoint on features and deliverables planned
 for the release.
 
+
+2027.2 TC and PTL Elections
+===========================
+
+.. _j-election-email-deadline:
+
+2027.2 Election Email Deadline
+------------------------------
+Contributors that will be in the electorate for the upcoming election
+should confirm their gerrit email addresses by this date (February 10th, 2027
+at 00:00 UTC). Electorate rolls are generated after this date and ballots will
+be sent to the listed gerrit email address.
+
+.. _j-election-nominations:
+
+2027.2 Election Nomination Open
+-------------------------------
+Candidates interested in serving for the next calendar year (TC), or
+development cycle (PTL) should announce their candidacies and platforms during
+this period.  Please see the `Election site`_ for specific timing information.
+
+.. _j-election-campaigning:
+
+2027.2 Election Campaigning Open
+--------------------------------
+The electorate has time to ask candidates questions about their platforms
+and debate topics before polling begins.  Please see the `Election site`_ for
+specific timing information.
+
+.. _j-election-voting:
+
+2027.2 Election Polling Open
+----------------------------
+Election polling for open seats on the TC and any required PTL elections.
+Please see the `Election site`_ for specific timing information.
+
+.. _j-election-close:
+
+2027.2 Election Polling Closes
+------------------------------
+All polls close in the 2027.2 Election and results announced.  Please see the
+`Election site`_ for specific timing information.
+
+.. _Election site: https://governance.openstack.org/election/
