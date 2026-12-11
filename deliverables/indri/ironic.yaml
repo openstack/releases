@@ -6,3 +6,11 @@ team: ironic
 type: service
 repository-settings:
   openstack/ironic: {}
+releases:
+  - version: 40.0.0
+    projects:
+      - repo: openstack/ironic
+        hash: 58a3daf685a73db6d53184d39563ba1ca9f72151
+branches:
+  - name: bugfix/40.0
+    location: 40.0.0

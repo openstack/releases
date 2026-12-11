@@ -12,3 +12,10 @@ releases:
     projects:
       - repo: openstack/networking-generic-switch
         hash: 25e3cf474e5cd8c4c22ed0b1e4e7ce0f890349e2
+  - version: 10.3.0
+    projects:
+      - repo: openstack/networking-generic-switch
+        hash: 9b5ec611c6ee03ac05246892a6140659fb70dc96
+branches:
+  - name: bugfix/10.3
+    location: 10.3.0

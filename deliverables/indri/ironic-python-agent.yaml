@@ -7,3 +7,11 @@ team: ironic
 type: other
 repository-settings:
   openstack/ironic-python-agent: {}
+releases:
+  - version: 14.0.0
+    projects:
+      - repo: openstack/ironic-python-agent
+        hash: b9bc0d9c8d9a5c8176014991c61aa672e62a9b3e
+branches:
+  - name: bugfix/14.0
+    location: 14.0.0
