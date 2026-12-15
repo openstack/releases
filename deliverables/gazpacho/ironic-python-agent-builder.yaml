@@ -24,6 +24,10 @@ releases:
     projects:
       - repo: openstack/ironic-python-agent-builder
         hash: e327f1a5017ff337ed3a8bf12eb76b870ce5416d
+  - version: 7.2.2
+    projects:
+      - repo: openstack/ironic-python-agent-builder
+        hash: ac7e834efe4842f1d3d8fe6504f3c07d2baf0689
 branches:
   - name: stable/2026.1
     location: 7.2.0
