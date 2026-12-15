@@ -19,6 +19,10 @@ releases:
       - repo: openstack/skyline-apiserver
         hash: 4af72bfd4577d115af29e428cd0affa116e22e70
     diff-start: 8.0.0
+  - version: 9.0.1
+    projects:
+      - repo: openstack/skyline-apiserver
+        hash: 81ed596fb0d2cab858062a7343e6c43af97b8693
 branches:
   - name: stable/2026.2
     location: 9.0.0.0rc1
