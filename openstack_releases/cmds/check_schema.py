@@ -18,7 +18,6 @@ import argparse
 import datetime
 import glob
 import logging
-import os
 import os.path
 import pkgutil
 import sys

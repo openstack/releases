@@ -62,8 +62,8 @@ def _list_table(add, headers, data, title='', columns=None):
             else:
                 # potentially multi-line string
                 add('     * %s' % lines[0])
-                for l in lines[1:]:
-                    add('       %s' % l)
+                for x in lines[1:]:
+                    add('       %s' % x)
     add('')
 
 
@@ -474,8 +474,8 @@ class HighlightsDirective(rst.Directive):
 
             tdata = None
             try:
-                tdata = GOV_DATA.get_team(team)
-            except:
+                tdata = _GOV_DATA.get_team(team)
+            except Exception:
                 # Team may have moved out of governance
                 pass
 

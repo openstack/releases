@@ -65,3 +65,18 @@ include = ["openstack_releases*"]
 
 [tool.setuptools.package-data]
 openstack_releases = ["data/*.yaml"]
+
+[tool.ruff]
+line-length = 79
+
+[tool.ruff.format]
+quote-style = "preserve"
+docstring-code-format = true
+
+[tool.ruff.lint]
+preview = true
+# TODO(stephenfin): The following rules are useful and should be enabled:
+#   G, LOG, UP
+select = ["E", "F", "W"]
+ignore = ["E501"]
+external = ["H"]

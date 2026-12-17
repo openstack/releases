@@ -15,7 +15,6 @@
 import configparser
 import json
 import logging
-import os
 import os.path
 import sys
 import time

@@ -13,7 +13,6 @@
 #    under the License.
 
 import logging
-import os
 import os.path
 import subprocess
 

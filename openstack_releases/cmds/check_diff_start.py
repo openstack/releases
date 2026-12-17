@@ -19,7 +19,6 @@
 import argparse
 import atexit
 import glob
-import os
 import os.path
 import shutil
 import tempfile
