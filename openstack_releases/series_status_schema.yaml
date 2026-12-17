@@ -1,32 +1,28 @@
 ---
 $schema: "http://json-schema.org/schema#"
 $id: "https://opendev.org/openstack/releases/src/branch/master/README.rst"
-
 # Do not allow any properties not defined here. This lets us catch
 # typos.
 additionalProperties: false
-
 type: "array"
 items:
   type: "object"
   additionalProperties: false
-  required:
-    - name
-    - status
+  required: ["name", "status"]
   properties:
     name:
       type: "string"
     release-id:
       type: "number"
-    status:
+    status: &status
       type: "string"
       enum:
-        - future
-        - development
-        - maintained
-        - extended maintenance
-        - unmaintained
-        - end of life
+        - "future"
+        - "development"
+        - "maintained"
+        - "extended maintenance"
+        - "unmaintained"
+        - "end of life"
     slurp:
       type: "string"
     initial-release:
@@ -36,35 +32,22 @@ items:
     next-phase:
       type: "object"
       additionalProperties: false
+      required: ["status"]
       properties:
-        required:
-          - status
-          - date
-        status:
-          type: "string"
-          enum:
-            - future
-            - development
-            - maintained
-            - extended maintenance
-            - unmaintained
-            - end of life
+        status: *status
         date:
           type: "date"
     signing-key:
       type: "object"
       additionalProperties: false
+      required: ["key", "start", "end"]
       properties:
-        required:
-          - key
-          - start
-          - end
         key:
           type: "string"
         start:
           type: "date"
         end:
           oneOf:
-          - type: date
-          - type: string
-            enum: ["present"]
+            - type: "date"
+            - type: "string"
+              enum: ["present"]
