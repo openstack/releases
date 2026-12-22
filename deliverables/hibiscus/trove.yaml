@@ -14,6 +14,10 @@ releases:
     projects:
       - repo: openstack/trove
         hash: 435f705fbbee993cb740a05c56b519721d90f757
+  - version: 26.0.1
+    projects:
+      - repo: openstack/trove
+        hash: 9291049637561a8a1a51c2a5dfe2743c51fccdbf
     diff-start: 25.0.0
 branches:
   - name: stable/2026.2
